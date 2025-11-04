@@ -1,5 +1,3 @@
 # bigdata-asignment5
 
-Clone the Repo
-To run the project, use a virtual environment like venv. 
-Finally run python3 assignment_redis.py
+To runn the project, first clone the project and use the command: python3 assignment_redis.py
